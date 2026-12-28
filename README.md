@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 👋 Hi, I'm Nirmala!
 
 ### Full-Stack Developer | React.js Developer | AI Enthusiast
@@ -19,9 +20,95 @@ My focus is on writing clean code, developing functional applications, and conti
 - 🗄️ Database management and data handling.
 - 🤖 Interested in Artificial Intelligence and automation.
 - 🚀 Passionate about building scalable and practical web applications.
+=======
+<div align="center">
+
+# Nirmala Chaudhary
+
+### Full-Stack Developer · BTech Computer Science Engineering Student
+
+Building responsive interfaces, practical backend systems, and AI-powered application features.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-A371F7?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nirmala-chaudhary-32984a362/)
+[![GitHub](https://img.shields.io/badge/GitHub-Nirmala617-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nirmala617)
+
+</div>
 
 ---
 
+## About
+
+I’m a **Full-Stack Developer** and **BTech Computer Science Engineering student** with a focus on React.js and backend development. I enjoy turning ideas into real-world applications, from responsive user interfaces to APIs and backend systems. I’m also interested in integrating AI capabilities into useful products.
+
+## Technical Skills
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,py,c" alt="JavaScript, TypeScript, Python, and C" />
+</p>
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,bootstrap" alt="HTML5, CSS3, React.js, and Bootstrap" />
+</p>
+>>>>>>> f4e697e (Add GitHub Actions workflow for contribution snake and update README.md with personal branding)
+
+### Backend & APIs
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express.js" />
+  <br />
+  <img src="https://img.shields.io/badge/REST%20APIs-3A2B50?style=flat-square&logoColor=white" alt="REST APIs" />
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB and MySQL" />
+</p>
+
+### Developer Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, Visual Studio Code, and Postman" />
+</p>
+
+### AI & Integrations
+
+<p>
+  <img src="https://img.shields.io/badge/AI%20API%20Integration-3A2B50?style=flat-square&logoColor=white" alt="AI API integration" />
+  <img src="https://img.shields.io/badge/Object%20Detection%20Integration-3A2B50?style=flat-square&logoColor=white" alt="Object detection integration" />
+  <img src="https://img.shields.io/badge/GPS--Based%20Functionality-3A2B50?style=flat-square&logoColor=white" alt="GPS-based functionality" />
+</p>
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Nirmala617&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A371F7&icon_color=A371F7&text_color=C9D1D9" alt="GitHub statistics for Nirmala617" />
+<img height="170" src="https://streak-stats.demolab.com?user=Nirmala617&hide_border=true&background=0D1117&ring=A371F7&fire=A371F7&currStreakLabel=A371F7&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak for Nirmala617" />
+
+<br />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nirmala617&layout=compact&hide_border=true&bg_color=0D1117&title_color=A371F7&text_color=C9D1D9&langs_count=8" alt="Most-used public repository languages for Nirmala617" />
+
+<br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nirmala617&bg_color=0D1117&color=C9D1D9&line=A371F7&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph for Nirmala617" width="100%" />
+
+</div>
+
+## Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Nirmala617/Nirmala617/output/github-snake-dark.svg" alt="Animated snake following Nirmala617's GitHub contributions" width="100%" />
+</div>
+
+---
+
+<<<<<<< HEAD
 ## 🛠️ Technical Expertise
 
 ### 💻 Programming Languages
@@ -83,3 +170,8 @@ My focus is on writing clean code, developing functional applications, and conti
 \<h3 align="center">✨ Building. Learning. Innovating. 🚀\</h3>
 
 \<p align="center">   \<i>Turning ideas into technology, one line of code at a time.\</i> \</p>
+=======
+<div align="center">
+  <sub>Thanks for stopping by.</sub>
+</div>
+>>>>>>> f4e697e (Add GitHub Actions workflow for contribution snake and update README.md with personal branding)
