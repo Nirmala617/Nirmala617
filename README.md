@@ -1,163 +1,85 @@
-<h1 align="center">👋 Hi, I'm Nirmala</h1>
+# 👋 Hi, I'm Nirmala!
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=A371F7&center=true&vCenter=true&width=560&height=50&lines=Full-Stack+Developer;AI+Enthusiast;React.js+Developer;Backend+Developer;Building+Real-World+Applications" alt="Typing SVG" />
-  </a>
-</p>
+### Full-Stack Developer | React.js Developer | AI Enthusiast
 
-<p align="center">
-  I build real-world applications, not just tutorial projects — currently focused on full-stack development,<br/>
-  backend systems, and AI-powered applications.
-</p>
+I'm a BTech Computer Science Engineering student passionate about software development, building modern web applications, and exploring AI-powered technologies.
 
-<p align="center">
-  <a href="https://github.com/Nirmala617?tab=followers">
-    <img src="https://img.shields.io/github/followers/Nirmala617?label=Followers&style=social" alt="GitHub followers" />
-  </a>
-  <a href="https://github.com/Nirmala617?tab=repositories&sort=stargazers">
-    <img src="https://img.shields.io/github/stars/Nirmala617?style=social" alt="GitHub stars" />
-  </a>
-  <a href="https://github.com/Nirmala617">
-    <img src="https://komarev.com/ghpvc/?username=Nirmala617&label=Profile%20Views&color=a371f7&style=flat" alt="Profile views" />
-  </a>
-</p>
+I enjoy developing responsive user interfaces, working with backend technologies, integrating databases, and creating practical software solutions.
+
+My focus is on writing clean code, developing functional applications, and continuously improving my engineering skills.
 
 ---
 
-## 📊 GitHub Stats
+## 👩‍💻 About Me
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats-sigma-pink.vercel.app/api?username=Nirmala617&show_icons=true&hide_border=true&theme=dark&bg_color=0D1117&title_color=A371F7&icon_color=A371F7&text_color=C9D1D9&include_all_commits=true&count_private=true" alt="Nirmala617's GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Nirmala617&hide_border=true&theme=dark&background=0D1117&ring=A371F7&fire=A371F7&currStreakLabel=A371F7" alt="Nirmala617's GitHub streak" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats-sigma-pink.vercel.app/api/top-langs/?username=Nirmala617&layout=compact&hide_border=true&theme=dark&bg_color=0D1117&title_color=A371F7&text_color=C9D1D9&langs_count=10" alt="Nirmala617's top languages" />
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph-mu.vercel.app/graph?username=Nirmala617&bg_color=0D1117&color=C9D1D9&line=A371F7&point=FFFFFF&area_color=A371F7&area=true&hide_border=true" alt="Nirmala617's activity graph" width="100%" />
-</p>
+- 🎓 BTech Computer Science Engineering Student.
+- 💻 Focused on Full-Stack Web Development.
+- ⚛️ Frontend development using React.js.
+- 🔧 Backend development and API integration.
+- 🗄️ Database management and data handling.
+- 🤖 Interested in Artificial Intelligence and automation.
+- 🚀 Passionate about building scalable and practical web applications.
 
 ---
 
-## 💻 Tech Stack
+## 🛠️ Technical Expertise
 
-**Languages**
+### 💻 Programming Languages
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,c,mysql" alt="Languages" />
-</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=js,ts,python,c](https://skillicons.dev/icons?i=js,ts,python,c)" /> \</p>
 
-**Frontend**
+### 🎨 Frontend Development
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,html,css,bootstrap" alt="Frontend" />
-</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,react](https://skillicons.dev/icons?i=html,css,bootstrap,react)" /> \</p>
 
-**Backend & Database**
+### ⚙️ Backend Development
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Backend & Database" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
+\</p>
 
-**Tools**
+### 🗄️ Databases
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Tools" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
+\</p>
 
----
+### 🔧 Developer Tools
 
-## 🚀 Featured Projects
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" /> \</p>
 
-### 🧠 VisionMate
-**AI-Powered Accessibility Application**
+### 🤖 AI & Integrations
 
-A mobile accessibility application that uses real-time AI object detection to help users understand objects detected through the camera. Includes GPS and SOS functionality for added safety, with support for both Android and iOS.
-
-**Key Features**
-- Real-time, camera-based AI object detection
-- GPS tracking and SOS emergency functionality
-- Cross-platform mobile app (Android & iOS)
-- API-driven object recognition pipeline
-
-<p align="center">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor"/>
-  <img src="https://img.shields.io/badge/AI%2FObject_Detection-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="AI / Object Detection"/>
-  <img src="https://img.shields.io/badge/GPS-34A853?style=flat-square&logo=googlemaps&logoColor=white" alt="GPS"/>
-</p>
-
-<p align="center">
-  <a href="YOUR_VISIONMATE_REPOSITORY_URL">🔗 View Repository</a>
-</p>
+- AI API integration
+- Object detection integration
+- REST API integration
+- GPS-based functionality
 
 ---
 
-### 🏘️ LAD Society
-**Community & Marketplace Platform**
+## 📊 GitHub Statistics
 
-A multi-module community platform connecting residents, vendors, and businesses through marketplace functionality and administrative management — with role-based authentication, vendor onboarding, and a payment-enabled activation workflow.
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Nirmala617&show_icons=true&theme=transparent&hide_border=true&title_color=A371F7&icon_color=A371F7&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=Nirmala617\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=A371F7\&icon_color=A371F7\&text_color=C9D1D9)" />
+&#x20; \<img width="49%" src="[https://streak-stats.demolab.com?user=Nirmala617&theme=transparent&hide_border=true&ring=A371F7&fire=A371F7&currStreakLabel=A371F7](https://streak-stats.demolab.com?user=Nirmala617\&theme=transparent\&hide_border=true\&ring=A371F7\&fire=A371F7\&currStreakLabel=A371F7)" />
+\</p>
 
-**Key Features**
-- Resident, vendor, and business management modules
-- Marketplace with product/service listings
-- Vendor registration and payment-based activation workflow
-- Admin dashboard with business & community moderation
-- Authentication, authorization, and role-based access control
-
-<p align="center">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white" alt="Mongoose"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
-</p>
-
-<p align="center">
-  <a href="YOUR_LAD_SOCIETY_REPOSITORY_URL">🔗 View Repository</a>
-</p>
+\<p align="center">
+&#x20; \<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Nirmala617&layout=compact&theme=transparent&hide_border=true&title_color=A371F7&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=Nirmala617\&layout=compact\&theme=transparent\&hide_border=true\&title_color=A371F7\&text_color=C9D1D9)" />
+\</p>
 
 ---
 
 ## 🐍 Contribution Snake
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nirmala617/Nirmala617/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nirmala617/Nirmala617/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/Nirmala617/Nirmala617/output/github-snake.svg" alt="Nirmala617's GitHub contribution snake" />
-  </picture>
-</p>
-
-<p align="center"><sub>A generated visualization of my contribution graph — it does not modify GitHub's native calendar.</sub></p>
-
----
-
-## ⚡ Currently Learning
-
-```text
-DSA → Backend Engineering → System Design → AI Engineering → Agentic AI
-```
+\<p align="center">   \<picture>     \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/Nirmala617/Nirmala617/output/github-snake-dark.svg](https://raw.githubusercontent.com/Nirmala617/Nirmala617/output/github-snake-dark.svg)" />     \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/Nirmala617/Nirmala617/output/github-snake.svg](https://raw.githubusercontent.com/Nirmala617/Nirmala617/output/github-snake.svg)" />     \<img src="[https://raw.githubusercontent.com/Nirmala617/Nirmala617/output/github-snake.svg](https://raw.githubusercontent.com/Nirmala617/Nirmala617/output/github-snake.svg)" alt="GitHub contribution snake" />   \</picture> \</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/Nirmala617"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+\<p align="center">   \<a href="[https://github.com/Nirmala617](https://github.com/Nirmala617)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/nirmala-chaudhary-32984a362/](https://www.linkedin.com/in/nirmala-chaudhary-32984a362/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
 
----
+\<h3 align="center">✨ Building. Learning. Innovating. 🚀\</h3>
 
-<h3 align="center">🚀 Building. Learning. Shipping.</h3>
+\<p align="center">   \<i>Turning ideas into technology, one line of code at a time.\</i> \</p>
